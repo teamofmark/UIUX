@@ -30,33 +30,37 @@ Greenpeace will present the campaign pop-up exhibition "The 1st Wave, Help Walte
 So, why is Walter heading to New York? Amidst the worsening climate crisis and marine pollution, the upcoming first Ocean COP1 in January 2027 presents a decisive opportunity to protect the oceans from destructive development activities, including reckless fishing. <b>Walter is preparing to embark on a journey of hope, carrying the passionate voices of citizens who yearn for ocean protection.</b>
 
  
-
+[부제 - 01]
 A special week of meeting whales and traveling underwater
-1. Walter, the Giant Whale That Appeared in the Middle of Seoul
-The first protagonist you will meet in the exhibition zone is Walter, a whale with a round face and a bright smile. Realized as a large sculpture, Walter warmly portrays a whale heading to New York.
-Take a photo with Walter and follow the stories embedded throughout the space. You can discover where Walter came from and why he is leaving for New York.
+    [순차 목록 - 01]
+    1. Walter, the Giant Whale That Appeared in the Middle of Seoul
+    The first protagonist you will meet in the exhibition zone is Walter, a whale with a round face and a bright smile. Realized as a large sculpture, Walter warmly portrays a whale heading to New York.
+    Take a photo with Walter and follow the stories embedded throughout the space. You can discover where Walter came from and why he is leaving for New York.
 
-2. From the Surface to the Deep Sea, an Underwater Journey Through Video
-In the large-screen video [Meet Walter's Ocean], underwater scenery rarely seen in everyday life unfolds before your eyes. Travel through the ocean following Walter's gaze, from the sunlit surface to the deep sea teeming with diverse marine life. You will also encounter the reality of the ocean hidden behind the beautiful scenery actually captured by a Greenpeace environmental monitoring vessel. Through the video, you can see the traces left on the marine ecosystem by human activities such as indiscriminate fishing, oil drilling, and deep-sea mining.
+    2. From the Surface to the Deep Sea, an Underwater Journey Through Video
+    In the large-screen video [Meet Walter's Ocean], underwater scenery rarely seen in everyday life unfolds before your eyes. Travel through the ocean following Walter's gaze, from the sunlit surface to the deep sea teeming with diverse marine life. You will also encounter the reality of the ocean hidden behind the beautiful scenery actually captured by a Greenpeace environmental monitoring vessel. Through the video, you can see the traces left on the marine ecosystem by human activities such as indiscriminate fishing, oil drilling, and deep-sea mining.
 
-3. Making a Big Wave with My Own Hands
-Do you have a story you would like to share for the ocean? This is a program where visitors create one large wave using messages they leave themselves. The messages, gathered one by one, blend with wave visuals on a large moving screen to form a massive wave. You can witness firsthand how individual small voices come together to create a unified movement.
+    3. Making a Big Wave with My Own Hands
+    Do you have a story you would like to share for the ocean? This is a program where visitors create one large wave using messages they leave themselves. The messages, gathered one by one, blend with wave visuals on a large moving screen to form a massive wave. You can witness firsthand how individual small voices come together to create a unified movement.
 
-4. A New York-themed photo booth and even a real-time gift event!
-A special photo booth will also be prepared to commemorate your trip with Walter. You can take photos using an exclusive photo frame modeled after the Greenpeace environmental monitoring vessel and take the printed pictures home, so capture Walter's journey to New York in photos with friends, loved ones, or family. Don't miss the timer event where you can receive a gift in real time.
+    4. A New York-themed photo booth and even a real-time gift event!
+    A special photo booth will also be prepared to commemorate your trip with Walter. You can take photos using an exclusive photo frame modeled after the Greenpeace environmental monitoring vessel and take the printed pictures home, so capture Walter's journey to New York in photos with friends, loved ones, or family. Don't miss the timer event where you can receive a gift in real time.
 
  
-
+[부제 - 02]
 The real reason Walter decided to sail was
-As mentioned above, the Global Ocean Treaty (BBNJ Agreement) officially entered into force on January 17, 2026, following approximately 20 years of international efforts. This established a legal basis for designating marine protected areas in the 'high seas,' which are oceans not under the jurisdiction of any single country, and for protecting marine biodiversity.
-
-And in the upcoming January 2027, the historic first Ocean COP1 will be held in New York. It is an important occasion to translate the treaty's commitments into actual measures for marine protection. Concrete action is required to realize the international community's promised goal of "protecting at least 30% of the world's oceans by 2030." Since the oceans will not be protected automatically just because the treaty has entered into force, Walter intends to set off for New York, carrying the voices of citizens calling for the protection of the seas.
+    [문단 - 01]
+    As mentioned above, the Global Ocean Treaty (BBNJ Agreement) officially entered into force on January 17, 2026, following approximately 20 years of international efforts. This established a legal basis for designating marine protected areas in the 'high seas,' which are oceans not under the jurisdiction of any single country, and for protecting marine biodiversity.
+    [문단 - 02]
+    And in the upcoming January 2027, the historic first Ocean COP1 will be held in New York. It is an important occasion to translate the treaty's commitments into actual measures for marine protection. Concrete action is required to realize the international community's promised goal of "protecting at least 30% of the world's oceans by 2030." Since the oceans will not be protected automatically just because the treaty has entered into force, Walter intends to set off for New York, carrying the voices of citizens calling for the protection of the seas.
 
  
-
+[부제 - 03]
 Let's create a wave of change together to protect the ocean!
-Meet Walter in person at Yongsan IPARK Mall in Seoul in November 26.
-
-Please lend your support to Walter's trip to New York and help create a wave of change that protects the ocean.
-
+    [문단 - 01]
+    Meet Walter in person at Yongsan IPARK Mall in Seoul in November 26.
+    [문단 - 02]
+    <b>Please lend your support to Walter's trip to New York and help create a wave of change that protects the ocean.</b>
+    
+[버튼 - 후원]
 Helping Walter get going to New York
